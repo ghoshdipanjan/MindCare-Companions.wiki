@@ -16,7 +16,7 @@ Offers meditation tips and keeps you in sync with wellness events through Micros
 * > Events : Find wellness events and book them.
 * > Benefit : Find wellbeing benefits.
 
-![image](https://github.com/ghoshdipanjan/MindCare-Companions/assets/4426335/4101a200-c60d-4b43-a524-974425a3f941)
+
 [Ai（愛）](https://microsoftapc.sharepoint.com/sites/MindCare-Companions/SitePages/Ai.aspx): Compassionate Communicator
 
 Speaks to you with love and encouragement. Take a break, engage yourself in some activities.
