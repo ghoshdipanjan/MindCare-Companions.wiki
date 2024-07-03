@@ -6,6 +6,8 @@ Feeling stressed, overwhelmed, or just needing a pick-me-up? Meet our three cari
 ![image](https://github.com/ghoshdipanjan/MindCare-Companions/assets/4426335/f5780daf-e927-4cd3-9f44-8c4d2fc9fc62)
 
 
+***
+
 ![image](https://github.com/ghoshdipanjan/MindCare-Companions/assets/4426335/e9992bcb-a4a2-40c9-9a8a-d387ae16bf21)
 
 [Kokoro（心）](https://github.com/ghoshdipanjan/MindCare-Companions/wiki/Kokoro): The serene guide
