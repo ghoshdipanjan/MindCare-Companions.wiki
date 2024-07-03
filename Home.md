@@ -7,7 +7,7 @@ Feeling stressed, overwhelmed, or just needing a pick-me-up? Meet our three cari
 
 
 ![image](https://github.com/ghoshdipanjan/MindCare-Companions/assets/4426335/e9992bcb-a4a2-40c9-9a8a-d387ae16bf21)
-[Kokoro（心）](https://microsoftapc.sharepoint.com/sites/MindCare-Companions/SitePages/Kokoro.aspx): The serene guide
+[Kokoro（心）](https://github.com/ghoshdipanjan/MindCare-Companions/wiki/Kokoro): The serene guide
 
 Offers meditation tips and keeps you in sync with wellness events through Microsoft internal resource.
  
@@ -16,8 +16,8 @@ Offers meditation tips and keeps you in sync with wellness events through Micros
 * > Events : Find wellness events and book them.
 * > Benefit : Find wellbeing benefits.
 
-
-[Ai（愛）](https://microsoftapc.sharepoint.com/sites/MindCare-Companions/SitePages/Ai.aspx): Compassionate Communicator
+![image](https://github.com/ghoshdipanjan/MindCare-Companions/assets/4426335/756cab55-3090-46d9-944d-31f20d6553f5)
+[Ai（愛）](https://github.com/ghoshdipanjan/MindCare-Companions/wiki/Ai): Compassionate Communicator
 
 Speaks to you with love and encouragement. Take a break, engage yourself in some activities.
  
@@ -27,7 +27,7 @@ Speaks to you with love and encouragement. Take a break, engage yourself in some
 * > Recommend : Recommend DnI activities.
 
 ![image](https://github.com/ghoshdipanjan/MindCare-Companions/assets/4426335/5cfe2435-4a38-44ea-91fa-76ea27d13ab0)
-[Tomo（友）](https://microsoftapc.sharepoint.com/sites/MindCare-Companions/SitePages/Tomo.aspx): Friendly Companion
+[Tomo（友）](https://github.com/ghoshdipanjan/MindCare-Companions/wiki/Tomo): Friendly Companion
 
 Believe in the power of connection. Reach out to colleagues, friends, and family.
  
