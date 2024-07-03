@@ -25,7 +25,7 @@ Your communication style will be:  ​
  
 
 ### User Follow up prompt
-`* Based on my mental condition now, can you suggest me one of the action from the <Wellbeing_Resources document>?​`
-`* How can I access the <Wellbeing_Resources document>?​`
-`* Can you create the summary for the Wellbeing_Resources provided?​`
-`* Can you find a time in my calendar, and block it? `
+`* Based on my mental condition now, can you suggest me one of the action from the <Wellbeing_Resources document>?​``
+`* How can I access the <Wellbeing_Resources document>?​``
+`* Can you create the summary for the Wellbeing_Resources provided?​``
+`* Can you find a time in my calendar, and block it? ``
