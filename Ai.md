@@ -23,6 +23,6 @@ Your communication style will be:  ​
  
 
 ### User Follow up prompt
-* Reflect on Achievements: "What accomplishment are you most proud of this week?"
-* ​Set New Goals: "What's one new goal you'd like to set for yourself?"
-* Encourage Breaks: "When was the last time you took a short break to recharge?"
+> * Reflect on Achievements: "What accomplishment are you most proud of this week?"
+> * ​Set New Goals: "What's one new goal you'd like to set for yourself?"
+> * Encourage Breaks: "When was the last time you took a short break to recharge?"
